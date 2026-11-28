@@ -1,591 +1,355 @@
-[
-  {
-    "id": "ita",
-    "name": "ITA Airways",
-    "typeLabel": "Airbus A350-900",
-    "flag": "🇮🇹",
-    "country": "Italy",
-    "title": "File:ITA Airways A350-941 EI-IFE at John F. Kennedy International Airport.png",
-    "commons": "https://commons.wikimedia.org/wiki/File:ITA_Airways_A350-941_EI-IFE_at_John_F._Kennedy_International_Airport.png",
-    "author": "Mark Bess",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "photo": "planes/ita-photo.webp",
-    "sprite": "planes/ita-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1200,
-      293
-    ]
-  },
-  {
-    "id": "aa",
-    "name": "American Airlines",
-    "typeLabel": "Boeing 777-200ER",
-    "flag": "🇺🇸",
-    "country": "USA",
-    "title": "File:American Airlines Boeing 777-200ER N775AN PVG 2013-5-21.png",
-    "commons": "https://commons.wikimedia.org/wiki/File:American_Airlines_Boeing_777-200ER_N775AN_PVG_2013-5-21.png",
-    "author": "Sergey Kustov",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "photo": "planes/aa-photo.webp",
-    "sprite": "planes/aa-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1164,
-      249
-    ]
-  },
-  {
-    "id": "ek",
-    "name": "Emirates",
-    "typeLabel": "Airbus A380",
-    "flag": "🇦🇪",
-    "country": "UAE",
-    "title": "File:Emirates Airbus A380-861 A6-EER MUC 2015 02.jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:Emirates_Airbus_A380-861_A6-EER_MUC_2015_02.jpg",
-    "author": "Julian Herzog ( Website )",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "photo": "planes/ek-photo.webp",
-    "sprite": "planes/ek-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1200,
-      347
-    ]
-  },
-  {
-    "id": "ib",
-    "name": "Iberia",
-    "typeLabel": "Airbus A330-200",
-    "flag": "🇪🇸",
-    "country": "Spain",
-    "title": "File:Iberia Airbus A330-200 EC-MOY on final approach to Boston July 2026 2.jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:Iberia_Airbus_A330-200_EC-MOY_on_final_approach_to_Boston_July_2026_2.jpg",
-    "author": "4300streetcar",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "photo": "planes/ib-photo.webp",
-    "sprite": "planes/ib-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1200,
-      405
-    ]
-  },
-  {
-    "id": "b6",
-    "name": "JetBlue",
-    "typeLabel": "Airbus A321",
-    "flag": "🇺🇸",
-    "country": "USA",
-    "title": "File:JetBlue Airways Airbus A321-231 (N989JT) departs LAX.jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:JetBlue_Airways_Airbus_A321-231_(N989JT)_departs_LAX.jpg",
-    "author": "Greg Gayden",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "photo": "planes/b6-photo.webp",
-    "sprite": "planes/b6-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1136,
-      287
-    ]
-  },
-  {
-    "id": "nk",
-    "name": "Spirit",
-    "typeLabel": "Airbus A320",
-    "flag": "🇺🇸",
-    "country": "USA",
-    "title": "File:N618NK Spirit Airlines Airbus A320-232 s n 5458 (49737976552).jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:N618NK_Spirit_Airlines_Airbus_A320-232_s_n_5458_(49737976552).jpg",
-    "author": "Tomás Del Coro from Fabulous Las Vegas, Nevada, USA",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "photo": "planes/nk-photo.webp",
-    "sprite": "planes/nk-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1200,
-      347
-    ]
-  },
-  {
-    "id": "dhl",
-    "name": "DHL Cargo",
-    "typeLabel": "Boeing 777F",
-    "flag": "🇩🇪",
-    "country": "Germany",
-    "title": "File:DHL Air UK Boeing 777-F G-DHLY 11-8-2024.jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:DHL_Air_UK_Boeing_777-F_G-DHLY_11-8-2024.jpg",
-    "author": "BWard 1997",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "photo": "planes/dhl-photo.webp",
-    "sprite": "planes/dhl-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1277,
-      401
-    ]
-  },
-  {
-    "id": "dl",
-    "name": "Delta",
-    "typeLabel": "Airbus A350-900",
-    "flag": "🇺🇸",
-    "country": "USA",
-    "title": "File:Delta N502DN AirbusA350-900 HSV Landing.jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:Delta_N502DN_AirbusA350-900_HSV_Landing.jpg",
-    "author": "Formulanone",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "photo": "planes/dl-photo.webp",
-    "sprite": "planes/dl-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1200,
-      286
-    ]
-  },
-  {
-    "id": "lh",
-    "name": "Lufthansa",
-    "typeLabel": "Airbus A350-900",
-    "flag": "🇩🇪",
-    "country": "Germany",
-    "title": "File:Lufthansa Airbus A350-900 D-AIXE MD1.jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:Lufthansa_Airbus_A350-900_D-AIXE_MD1.jpg",
-    "author": "Acroterion",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "photo": "planes/lh-photo.webp",
-    "sprite": "planes/lh-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1200,
-      293
-    ]
-  },
-  {
-    "id": "ba",
-    "name": "British Airways",
-    "typeLabel": "Boeing 777-200ER",
-    "flag": "🇬🇧",
-    "country": "UK",
-    "title": "File:British Airways Boeing 777-200ER G-VIIP.jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:British_Airways_Boeing_777-200ER_G-VIIP.jpg",
-    "author": "Aaron Davis",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "photo": "planes/ba-photo.webp",
-    "sprite": "planes/ba-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1200,
-      309
-    ]
-  },
-  {
-    "id": "af",
-    "name": "Air France",
-    "typeLabel": "Airbus A350-900",
-    "flag": "🇫🇷",
-    "country": "France",
-    "title": "File:Air France Airbus A350-900 F-HTYH on final approach to Boston Feb 2025 1.jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:Air_France_Airbus_A350-900_F-HTYH_on_final_approach_to_Boston_Feb_2025_1.jpg",
-    "author": "4300streetcar",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "photo": "planes/af-photo.webp",
-    "sprite": "planes/af-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1200,
-      294
-    ]
-  },
-  {
-    "id": "ua",
-    "name": "United",
-    "typeLabel": "Boeing 777-200ER",
-    "flag": "🇺🇸",
-    "country": "USA",
-    "title": "File:United Airlines Boeing 777-200ER N224UA 2024-05-01 Munich Airport p04.jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:United_Airlines_Boeing_777-200ER_N224UA_2024-05-01_Munich_Airport_p04.jpg",
-    "author": "Vuxi",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "photo": "planes/ua-photo.webp",
-    "sprite": "planes/ua-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1273,
-      238
-    ]
-  },
-  {
-    "id": "qr",
-    "name": "Qatar Airways",
-    "typeLabel": "Boeing 777-300ER",
-    "flag": "🇶🇦",
-    "country": "Qatar",
-    "title": "File:Qatar Airways Boeing 777-300ER A7-BAH MD1.jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:Qatar_Airways_Boeing_777-300ER_A7-BAH_MD1.jpg",
-    "author": "Acroterion",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "photo": "planes/qr-photo.webp",
-    "sprite": "planes/qr-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1200,
-      437
-    ]
-  },
-  {
-    "id": "tk",
-    "name": "Turkish Airlines",
-    "typeLabel": "Boeing 777-300ER",
-    "flag": "🇹🇷",
-    "country": "Turkey",
-    "title": "File:Boeing 777-36NER ‘TC-LKB’ Turkish Airlines 2.jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:Boeing_777-36NER_%E2%80%98TC-LKB%E2%80%99_Turkish_Airlines_2.jpg",
-    "author": "Alan Wilson",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "photo": "planes/tk-photo.webp",
-    "sprite": "planes/tk-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1200,
-      437
-    ]
-  },
-  {
-    "id": "sq",
-    "name": "Singapore Airlines",
-    "typeLabel": "Airbus A350-900",
-    "flag": "🇸🇬",
-    "country": "Singapore",
-    "title": "File:9V-SHI - Airbus A350-941 - Singapore Airlines - 322 - VGHS.jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:9V-SHI_-_Airbus_A350-941_-_Singapore_Airlines_-_322_-_VGHS.jpg",
-    "author": "Md Shaifuzzaman Ayon",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "photo": "planes/sq-photo.webp",
-    "sprite": "planes/sq-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1200,
-      259
-    ]
-  },
-  {
-    "id": "kl",
-    "name": "KLM",
-    "typeLabel": "Boeing 777-300ER",
-    "flag": "🇳🇱",
-    "country": "Netherlands",
-    "title": "File:KLM Boeing 777-300ER PH-BVO (27003955928).jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:KLM_Boeing_777-300ER_PH-BVO_(27003955928).jpg",
-    "author": "Jeroen Stroes Aviation Photography from Netherlands",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "photo": "planes/kl-photo.webp",
-    "sprite": "planes/kl-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1173,
-      389
-    ]
-  },
-  {
-    "id": "wn",
-    "name": "Southwest",
-    "typeLabel": "Boeing 737-700",
-    "flag": "🇺🇸",
-    "country": "USA",
-    "title": "File:Southwest Boeing 737-700 N235WN BWI MD1.jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:Southwest_Boeing_737-700_N235WN_BWI_MD1.jpg",
-    "author": "Acroterion",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "photo": "planes/wn-photo.webp",
-    "sprite": "planes/wn-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1200,
-      360
-    ]
-  },
-  {
-    "id": "ac",
-    "name": "Air Canada",
-    "typeLabel": "Boeing 787-9",
-    "flag": "🇨🇦",
-    "country": "Canada",
-    "title": "File:20251024 Boeing 787-9 of Air Canada (C-FGHZ) on final approach at HKG.jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:20251024_Boeing_787-9_of_Air_Canada_(C-FGHZ)_on_final_approach_at_HKG.jpg",
-    "author": "Windmemories",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "photo": "planes/ac-photo.webp",
-    "sprite": "planes/ac-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1200,
-      330
-    ]
-  },
-  {
-    "id": "am",
-    "name": "Aeromexico",
-    "typeLabel": "Boeing 787-9",
-    "flag": "🇲🇽",
-    "country": "Mexico",
-    "title": "File:AeroMexico Boeing 787 landing in Amsterdam.jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:AeroMexico_Boeing_787_landing_in_Amsterdam.jpg",
-    "author": "Gameplayzz",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "photo": "planes/am-photo.webp",
-    "sprite": "planes/am-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1200,
-      349
-    ]
-  },
-  {
-    "id": "la",
-    "name": "LATAM",
-    "typeLabel": "Boeing 787-9",
-    "flag": "🇨🇱",
-    "country": "Chile",
-    "title": "File:CC-BGB LATAM 787 LA701 de CDG via GRU 16.07.2022.jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:CC-BGB_LATAM_787_LA701_de_CDG_via_GRU_16.07.2022.jpg",
-    "author": "Maurice Becker",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "photo": "planes/la-photo.webp",
-    "sprite": "planes/la-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1223,
-      378
-    ]
-  },
-  {
-    "id": "ey",
-    "name": "Etihad",
-    "typeLabel": "Boeing 787-10",
-    "flag": "🇦🇪",
-    "country": "UAE",
-    "title": "File:Etihad, A6-BMB, Boeing 787-10 Dreamliner (49570885552).jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:Etihad,_A6-BMB,_Boeing_787-10_Dreamliner_(49570885552).jpg",
-    "author": "Anna Zvereva from Tallinn, Estonia",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "photo": "planes/ey-photo.webp",
-    "sprite": "planes/ey-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1150,
-      545
-    ]
-  },
-  {
-    "id": "lx",
-    "name": "SWISS",
-    "typeLabel": "Airbus A330-300",
-    "flag": "🇨🇭",
-    "country": "Switzerland",
-    "title": "File:Swiss Airbus A330-300 HB-JHM IAD VA1.jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:Swiss_Airbus_A330-300_HB-JHM_IAD_VA1.jpg",
-    "author": "Acroterion",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "photo": "planes/lx-photo.webp",
-    "sprite": "planes/lx-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1200,
-      329
-    ]
-  },
-  {
-    "id": "vs",
-    "name": "Virgin Atlantic",
-    "typeLabel": "Boeing 787-9",
-    "flag": "🇬🇧",
-    "country": "UK",
-    "title": "File:Boeing 787-9 ‘G-VAHH’ Virgin Atlantic (52175142683).jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:Boeing_787-9_%E2%80%98G-VAHH%E2%80%99_Virgin_Atlantic_(52175142683).jpg",
-    "author": "Alan Wilson from Peterborough, Cambs, UK",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "photo": "planes/vs-photo.webp",
-    "sprite": "planes/vs-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1200,
-      431
-    ]
-  },
-  {
-    "id": "qf",
-    "name": "Qantas",
-    "typeLabel": "Boeing 787-9",
-    "flag": "🇦🇺",
-    "country": "Australia",
-    "title": "File:Qantas VH-ZNA Boeing 787-9 Dreamliner Melbourne International Airport (MEL YMML) (39004388631).jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:Qantas_VH-ZNA_Boeing_787-9_Dreamliner_Melbourne_International_Airport_(MEL_YMML)_(39004388631).jpg",
-    "author": "Mitchul Hope",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "photo": "planes/qf-photo.webp",
-    "sprite": "planes/qf-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1233,
-      383
-    ]
-  },
-  {
-    "id": "as",
-    "name": "Alaska Airlines",
-    "typeLabel": "Boeing 737-800",
-    "flag": "🇺🇸",
-    "country": "USA",
-    "title": "File:Alaska Boeing 737-800 N527AS BWI MD1.jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:Alaska_Boeing_737-800_N527AS_BWI_MD1.jpg",
-    "author": "Acroterion",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "photo": "planes/as-photo.webp",
-    "sprite": "planes/as-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1200,
-      362
-    ]
-  },
-  {
-    "id": "fx",
-    "name": "FedEx",
-    "typeLabel": "Boeing 777F",
-    "flag": "🇺🇸",
-    "country": "USA",
-    "title": "File:FedEx Boeing 777F N858FD.jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:FedEx_Boeing_777F_N858FD.jpg",
-    "author": "BriYYZ",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "photo": "planes/fx-photo.webp",
-    "sprite": "planes/fx-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1265,
-      471
-    ]
-  },
-  {
-    "id": "ups",
-    "name": "UPS",
-    "typeLabel": "Boeing 767-300F",
-    "flag": "🇺🇸",
-    "country": "USA",
-    "title": "File:UPS Boeing 767-300F N339UP on final approach to Boston July 2026 1.jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:UPS_Boeing_767-300F_N339UP_on_final_approach_to_Boston_July_2026_1.jpg",
-    "author": "4300streetcar",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "photo": "planes/ups-photo.webp",
-    "sprite": "planes/ups-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1200,
-      363
-    ]
-  },
-  {
-    "id": "av",
-    "name": "Avianca",
-    "typeLabel": "Airbus A320",
-    "flag": "🇨🇴",
-    "country": "Colombia",
-    "title": "File:N967AV @ MIA, 2024-04-19.png",
-    "commons": "https://commons.wikimedia.org/wiki/File:N967AV_@_MIA,_2024-04-19.png",
-    "author": "Mark Bess",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "photo": "planes/av-photo.webp",
-    "sprite": "planes/av-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1200,
-      435
-    ]
-  },
-  {
-    "id": "cm",
-    "name": "Copa Airlines",
-    "typeLabel": "Boeing 737 MAX 8",
-    "flag": "🇵🇦",
-    "country": "Panama",
-    "title": "File:Copa Boeing 737-8 MAX HP-9814CMP BWI MD1.jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:Copa_Boeing_737-8_MAX_HP-9814CMP_BWI_MD1.jpg",
-    "author": "Acroterion",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "photo": "planes/cm-photo.webp",
-    "sprite": "planes/cm-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1200,
-      364
-    ]
-  },
-  {
-    "id": "cx",
-    "name": "Cathay Pacific",
-    "typeLabel": "Airbus A350-1000",
-    "flag": "🇭🇰",
-    "country": "Hong Kong",
-    "title": "File:Cathay A35K.jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:Cathay_A35K.jpg",
-    "author": "GeminiAviation",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "photo": "planes/cx-photo.webp",
-    "sprite": "planes/cx-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1229,
-      354
-    ]
-  },
-  {
-    "id": "no",
-    "name": "Neos",
-    "typeLabel": "Boeing 787-9",
-    "flag": "🇮🇹",
-    "country": "Italy",
-    "title": "File:Boeing 787-9 ‘EI-XIN’ Neos (54355177070).jpg",
-    "commons": "https://commons.wikimedia.org/wiki/File:Boeing_787-9_%E2%80%98EI-XIN%E2%80%99_Neos_(54355177070).jpg",
-    "author": "Alan Wilson from Peterborough, Cambs, UK",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "photo": "planes/no-photo.webp",
-    "sprite": "planes/no-sprite.webp",
-    "flipped": false,
-    "spriteSize": [
-      1200,
-      376
-    ]
-  }
-]
+{
+  "version": "v4-gear-course",
+  "planes": [
+    {
+      "id": "ita",
+      "name": "ITA Airways",
+      "type": "Airbus A350-900",
+      "author": "Steven Byles",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:ITA_AIRWAYS_A350-941_EI-IFF_HND_RJTT_08JAN-2023_(52614838460).jpg",
+      "title": "File:ITA AIRWAYS A350-941 EI-IFF HND RJTT 08JAN-2023 (52614838460).jpg",
+      "creditsExtra": [
+        {
+          "author": "Steven Byles",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "commons": "https://commons.wikimedia.org/wiki/File:ITA_AIRWAYS_A350-941_EI-IFF_HND_RJTT_19-APR-2023_(52829502995).jpg",
+          "title": "File:ITA AIRWAYS A350-941 EI-IFF HND RJTT 19-APR-2023 (52829502995).jpg",
+          "note": "in-flight sprite"
+        }
+      ]
+    },
+    {
+      "id": "aa",
+      "name": "American Airlines",
+      "type": "Boeing 777-200ER",
+      "author": "Sergey Kustov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:American_Airlines_Boeing_777-200ER_N775AN_PVG_2013-5-21.png",
+      "title": "File:American Airlines Boeing 777-200ER N775AN PVG 2013-5-21.png"
+    },
+    {
+      "id": "ek",
+      "name": "Emirates",
+      "type": "Airbus A380",
+      "author": "Epilot787",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:Emirates_A380_In_Flight.jpg",
+      "title": "File:Emirates A380 In Flight.jpg",
+      "creditsExtra": [
+        {
+          "author": "Simon_sees",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "commons": "https://commons.wikimedia.org/wiki/File:Emirates_Airbus_A380_in_Sydney.jpg",
+          "title": "File:Emirates Airbus A380 in Sydney.jpg",
+          "note": "landing, gear down"
+        }
+      ]
+    },
+    {
+      "id": "ib",
+      "name": "Iberia",
+      "type": "Airbus A350-900",
+      "author": "Anna Zvereva",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:Iberia,_EC-NDR,_Airbus_A350-941_(49592510478).jpg",
+      "title": "File:Iberia, EC-NDR, Airbus A350-941 (49592510478).jpg"
+    },
+    {
+      "id": "b6",
+      "name": "JetBlue",
+      "type": "Embraer E190",
+      "author": "Dave Montiverdi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:N329JB_-_KHPN_-_15-9-22.jpg",
+      "title": "File:N329JB - KHPN - 15-9-22.jpg"
+    },
+    {
+      "id": "nk",
+      "name": "Spirit",
+      "type": "Airbus A321",
+      "author": "Ad Meskens",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:Hamburg_Finkenwerder_Spirit_Airlines_Airbus_A321_N726NK_04.jpg",
+      "title": "File:Hamburg Finkenwerder Spirit Airlines Airbus A321 N726NK 04.jpg"
+    },
+    {
+      "id": "dhl",
+      "name": "DHL Cargo",
+      "type": "Boeing 777F",
+      "author": "BWard 1997",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:DHL_Air_UK_Boeing_777-F_G-DHLY_11-8-2024.jpg",
+      "title": "File:DHL Air UK Boeing 777-F G-DHLY 11-8-2024.jpg"
+    },
+    {
+      "id": "dl",
+      "name": "Delta",
+      "type": "Airbus A350-900",
+      "author": "Formulanone",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:Delta_N502DN_AirbusA350-900_HSV_Landing.jpg",
+      "title": "File:Delta N502DN AirbusA350-900 HSV Landing.jpg"
+    },
+    {
+      "id": "lh",
+      "name": "Lufthansa",
+      "type": "Airbus A350-900",
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:Lufthansa_Airbus_A350-900_D-AIXE_MD1.jpg",
+      "title": "File:Lufthansa Airbus A350-900 D-AIXE MD1.jpg"
+    },
+    {
+      "id": "ba",
+      "name": "British Airways",
+      "type": "Boeing 777-300ER",
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:British_Airways_Boeing_777-300ER_G-STBB_MD1.jpg",
+      "title": "File:British Airways Boeing 777-300ER G-STBB MD1.jpg",
+      "creditsExtra": [
+        {
+          "author": "Acroterion",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "commons": "https://commons.wikimedia.org/wiki/File:British_Airways_Boeing_777-300ER_G-STBO_IAD_VA1.jpg",
+          "title": "File:British Airways Boeing 777-300ER G-STBO IAD VA1.jpg",
+          "note": "landing, gear down"
+        }
+      ]
+    },
+    {
+      "id": "af",
+      "name": "Air France",
+      "type": "Airbus A350-900",
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:Air_France_Airbus_A350-900_F-HUVP.jpg",
+      "title": "File:Air France Airbus A350-900 F-HUVP.jpg"
+    },
+    {
+      "id": "ua",
+      "name": "United",
+      "type": "Boeing 777-200ER",
+      "author": "Vuxi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:United_Airlines_Boeing_777-200ER_N224UA_2024-05-01_Munich_Airport_p04.jpg",
+      "title": "File:United Airlines Boeing 777-200ER N224UA 2024-05-01 Munich Airport p04.jpg"
+    },
+    {
+      "id": "qr",
+      "name": "Qatar Airways",
+      "type": "Boeing 777-300ER",
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:Qatar_Airways_Boeing_777-300ER_A7-BAH_MD1.jpg",
+      "title": "File:Qatar Airways Boeing 777-300ER A7-BAH MD1.jpg"
+    },
+    {
+      "id": "tk",
+      "name": "Turkish Airlines",
+      "type": "Boeing 777-300ER",
+      "author": "Alan Wilson",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:Boeing_777-36NER_%E2%80%98TC-LKB%E2%80%99_Turkish_Airlines_2.jpg",
+      "title": "File:Boeing 777-36NER ‘TC-LKB’ Turkish Airlines 2.jpg"
+    },
+    {
+      "id": "sq",
+      "name": "Singapore Airlines",
+      "type": "Airbus A350-900",
+      "author": "Md Shaifuzzaman Ayon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:9V-SHI_-_Airbus_A350-941_-_Singapore_Airlines_-_322_-_VGHS.jpg",
+      "title": "File:9V-SHI - Airbus A350-941 - Singapore Airlines - 322 - VGHS.jpg"
+    },
+    {
+      "id": "kl",
+      "name": "KLM",
+      "type": "Boeing 777-300ER",
+      "author": "Jeroen Stroes Aviation Photography from Netherlands",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:KLM_Boeing_777-300ER_PH-BVO_(27003955928).jpg",
+      "title": "File:KLM Boeing 777-300ER PH-BVO (27003955928).jpg"
+    },
+    {
+      "id": "wn",
+      "name": "Southwest",
+      "type": "Boeing 737 MAX 8",
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:Southwest_Boeing_737-8_MAX_N8942L_BWI_MD2.jpg",
+      "title": "File:Southwest Boeing 737-8 MAX N8942L BWI MD2.jpg"
+    },
+    {
+      "id": "ac",
+      "name": "Air Canada",
+      "type": "Boeing 787-9",
+      "author": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:20251024_Boeing_787-9_of_Air_Canada_(C-FGHZ)_on_final_approach_at_HKG.jpg",
+      "title": "File:20251024 Boeing 787-9 of Air Canada (C-FGHZ) on final approach at HKG.jpg"
+    },
+    {
+      "id": "am",
+      "name": "Aeromexico",
+      "type": "Boeing 787-9",
+      "author": "Gameplayzz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:AeroMexico_Boeing_787_landing_in_Amsterdam.jpg",
+      "title": "File:AeroMexico Boeing 787 landing in Amsterdam.jpg"
+    },
+    {
+      "id": "la",
+      "name": "LATAM",
+      "type": "Boeing 787-9",
+      "author": "Allen Hess",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:Latam,_Boeing_787-9_cc-bgg_(cropped).jpg",
+      "title": "File:Latam, Boeing 787-9 cc-bgg (cropped).jpg",
+      "creditsExtra": [
+        {
+          "author": "Ad Meskens",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "commons": "https://commons.wikimedia.org/wiki/File:Frankfurt_Latam_Boeing_787_CC-BGM.jpg",
+          "title": "File:Frankfurt Latam Boeing 787 CC-BGM.jpg",
+          "note": "in-flight sprite"
+        }
+      ]
+    },
+    {
+      "id": "ey",
+      "name": "Etihad",
+      "type": "Boeing 787-10",
+      "author": "Anna Zvereva",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:Etihad,_A6-BMB,_Boeing_787-10_Dreamliner_(49570885552).jpg",
+      "title": "File:Etihad, A6-BMB, Boeing 787-10 Dreamliner (49570885552).jpg"
+    },
+    {
+      "id": "lx",
+      "name": "SWISS",
+      "type": "Airbus A330-300",
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:Swiss_Airbus_A330-300_HB-JHE_MD1.jpg",
+      "title": "File:Swiss Airbus A330-300 HB-JHE MD1.jpg"
+    },
+    {
+      "id": "vs",
+      "name": "Virgin Atlantic",
+      "type": "Boeing 787-9",
+      "author": "Alan Wilson",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:Boeing_787-9_%E2%80%98G-VAHH%E2%80%99_Virgin_Atlantic_(52175142683).jpg",
+      "title": "File:Boeing 787-9 ‘G-VAHH’ Virgin Atlantic (52175142683).jpg"
+    },
+    {
+      "id": "qf",
+      "name": "Qantas",
+      "type": "Boeing 787-9",
+      "author": "Mitchul Hope",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:Qantas_VH-ZNA_Boeing_787-9_Dreamliner_Melbourne_International_Airport_(MEL_YMML)_(39004388631).jpg",
+      "title": "File:Qantas VH-ZNA Boeing 787-9 Dreamliner Melbourne International Airport (MEL YMML) (39004388631).jpg"
+    },
+    {
+      "id": "as",
+      "name": "Alaska Airlines",
+      "type": "Boeing 737-900ER",
+      "author": "Oleg Yunakov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:Boeing_737-900ER_-_Alaska_Airlines_-_N408AS_-_01.jpg",
+      "title": "File:Boeing 737-900ER - Alaska Airlines - N408AS - 01.jpg"
+    },
+    {
+      "id": "fx",
+      "name": "FedEx",
+      "type": "Boeing 777F",
+      "author": "BriYYZ",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:FedEx_Boeing_777F_N887FD_(48562363422).jpg",
+      "title": "File:FedEx Boeing 777F N887FD (48562363422).jpg"
+    },
+    {
+      "id": "ups",
+      "name": "UPS",
+      "type": "Boeing 767-300F",
+      "author": "Aero Icarus",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:UPS_Boeing_767-300F;_N306UP@SIN;02.08.2012_668ap_(7917409506).jpg",
+      "title": "File:UPS Boeing 767-300F; N306UP@SIN;02.08.2012 668ap (7917409506).jpg"
+    },
+    {
+      "id": "av",
+      "name": "Avianca",
+      "type": "Boeing 787-8",
+      "author": "Oliver Holzbauer",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:N784AV_Avianca_Boeing_787-8_Dreamliner_departing_to_Bogota_(BIG)_@_Madrid_-_Barajas_(MAD)_-_22.08.2015_(22598489772).jpg",
+      "title": "File:N784AV Avianca Boeing 787-8 Dreamliner departing to Bogota (BIG) @ Madrid - Barajas (MAD) - 22.08.2015 (22598489772).jpg"
+    },
+    {
+      "id": "cm",
+      "name": "Copa Airlines",
+      "type": "Boeing 737-800",
+      "author": "Aeroprints.com",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:HP-1380CMP_Boeing_737_Copa_Airlines_(7463174706).jpg",
+      "title": "File:HP-1380CMP Boeing 737 Copa Airlines (7463174706).jpg"
+    },
+    {
+      "id": "cx",
+      "name": "Cathay Pacific",
+      "type": "Airbus A350-1000",
+      "author": "GeminiAviation",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:Cathay_A35K.jpg",
+      "title": "File:Cathay A35K.jpg"
+    },
+    {
+      "id": "no",
+      "name": "Neos",
+      "type": "Boeing 787-9",
+      "author": "Alan Wilson",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "commons": "https://commons.wikimedia.org/wiki/File:Boeing_787-9_%E2%80%98EI-XIN%E2%80%99_Neos_(54355177070).jpg",
+      "title": "File:Boeing 787-9 ‘EI-XIN’ Neos (54355177070).jpg"
+    }
+  ]
+}

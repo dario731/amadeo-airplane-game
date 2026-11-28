@@ -1,14 +1,23 @@
 {
   "name": "Amadeo's Sky Adventure",
   "short_name": "Amadeo Planes",
-  "start_url": "./index.html?v=3",
+  "start_url": "./index.html?v=4",
   "scope": "./",
   "display": "fullscreen",
   "orientation": "any",
   "background_color": "#4aa8ff",
   "theme_color": "#3d9bff",
   "icons": [
-    {"src": "icon.png?v=3", "sizes": "180x180", "type": "image/png"},
-    {"src": "icon-512.png?v=3", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+    {
+      "src": "icon.png?v=4",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png?v=4",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
   ]
 }
